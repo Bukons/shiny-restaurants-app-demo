@@ -1,0 +1,69 @@
+restaurant,item_code,item_desc,subgroup,segment,unit,adjust_neg_qty,adjust_pos_qty,loss_qty,stock_qty
+Aurora Bistro,P001,Beef ribeye,Red meat,COZINHA,kg,-2.2,6.41,3.18,-13.85
+Aurora Bistro,P002,Chicken breast,Chicken,COZINHA,kg,-0.2,8.67,7.34,3.58
+Aurora Bistro,P003,Shrimp 21/25,Shrimp,COZINHA,kg,-11.45,2.14,2.46,10.49
+Aurora Bistro,P004,Romaine lettuce,Leafy greens,COZINHA,kg,-9.75,2.62,2.82,28.61
+Aurora Bistro,P005,Tomato,Vegetables,COZINHA,kg,-1.05,3.02,2.91,22.91
+Aurora Bistro,P006,Mozzarella,Cheese,COZINHA,kg,-2.2,4.52,3.42,17.59
+Aurora Bistro,P007,Arborio rice,Rice & grains,COZINHA,kg,-0.83,3.77,1.12,29.51
+Aurora Bistro,P008,Olive oil,Sauces,COZINHA,L,-6.81,7.39,3.28,3.67
+Aurora Bistro,P009,Pilsner keg,Beer,BAR,L,-6.03,2.01,3.99,-18.16
+Aurora Bistro,P010,Cola syrup,Soft drinks,BAR,L,-1.93,5.48,0.42,-10.23
+Aurora Bistro,P011,House red wine,Wine,GERENTE,bottle,-2.34,5.89,2.57,1.16
+Aurora Bistro,P012,London dry gin,Spirits,BAR,bottle,-14.16,4.19,2.36,16.64
+Aurora Bistro,P013,Burger bun,Bread,COZINHA,unit,-6.49,6.42,4.42,-1.16
+Aurora Bistro,P014,Kitchen sanitizer,Supplies,COMPARTILHADO,L,-6.67,1.81,2.19,-7.37
+Aurora Bistro,P015,Compostable box,Takeout,COMPARTILHADO,unit,-7.08,1.07,1.75,16.34
+Aurora Bistro,P016,Fresh basil,Herbs,OUTRO,kg,-0.04,6.1,0.86,15.63
+Aurora Bistro,P017,Truffle mushrooms,Seasonal,EXCLUIDOS,kg,-4.75,9.05,2.19,20.64
+Laguna Grill,P001,Beef ribeye,Red meat,COZINHA,kg,-8.57,3.16,1.06,18.93
+Laguna Grill,P002,Chicken breast,Chicken,COZINHA,kg,-10.37,3.94,2.09,-12.08
+Laguna Grill,P003,Shrimp 21/25,Shrimp,COZINHA,kg,-9.2,2.74,6.11,18.09
+Laguna Grill,P004,Romaine lettuce,Leafy greens,COZINHA,kg,-8.23,3.27,1.72,5.64
+Laguna Grill,P005,Tomato,Vegetables,COZINHA,kg,-6.84,4.32,4.7,19.76
+Laguna Grill,P006,Mozzarella,Cheese,COZINHA,kg,-2.83,2.19,2.11,26.97
+Laguna Grill,P007,Arborio rice,Rice & grains,COZINHA,kg,-5.06,4.24,1.09,13.19
+Laguna Grill,P008,Olive oil,Sauces,COZINHA,L,-12.41,3.82,5.4,26.54
+Laguna Grill,P009,Pilsner keg,Beer,BAR,L,-13.87,2.79,1.36,-3.18
+Laguna Grill,P010,Cola syrup,Soft drinks,BAR,L,-2.27,5.16,1.24,22.15
+Laguna Grill,P011,House red wine,Wine,GERENTE,bottle,-7.07,2.07,5.58,-11.43
+Laguna Grill,P012,London dry gin,Spirits,BAR,bottle,-4.76,1.7,0.88,36.8
+Laguna Grill,P013,Burger bun,Bread,COZINHA,unit,-4.8,4.23,4.42,40.58
+Laguna Grill,P014,Kitchen sanitizer,Supplies,COMPARTILHADO,L,-11.88,3.18,2.53,21.44
+Laguna Grill,P015,Compostable box,Takeout,COMPARTILHADO,unit,-3.44,4.08,7.9,10.97
+Laguna Grill,P016,Fresh basil,Herbs,OUTRO,kg,-3.93,3.43,0.46,34.94
+Laguna Grill,P017,Truffle mushrooms,Seasonal,EXCLUIDOS,kg,-3.61,6.31,3.24,30.18
+Brasa & Co.,P001,Beef ribeye,Red meat,COZINHA,kg,-12.22,8.19,3.44,18.1
+Brasa & Co.,P002,Chicken breast,Chicken,COZINHA,kg,-4.21,4.94,4.7,26.52
+Brasa & Co.,P003,Shrimp 21/25,Shrimp,COZINHA,kg,-3.89,0.7,2.85,6.18
+Brasa & Co.,P004,Romaine lettuce,Leafy greens,COZINHA,kg,-4.54,7.03,2.67,-8.8
+Brasa & Co.,P005,Tomato,Vegetables,COZINHA,kg,-12.36,3.45,2.3,-8.53
+Brasa & Co.,P006,Mozzarella,Cheese,COZINHA,kg,-4.85,3.75,3.88,-3.23
+Brasa & Co.,P007,Arborio rice,Rice & grains,COZINHA,kg,-6.86,6.6,3.39,18.25
+Brasa & Co.,P008,Olive oil,Sauces,COZINHA,L,-4.62,2.67,0.79,-5.96
+Brasa & Co.,P009,Pilsner keg,Beer,BAR,L,-6.49,0.66,0.92,14.63
+Brasa & Co.,P010,Cola syrup,Soft drinks,BAR,L,-2.98,2.46,0.96,4.03
+Brasa & Co.,P011,House red wine,Wine,GERENTE,bottle,-4.24,4.57,4.84,20.42
+Brasa & Co.,P012,London dry gin,Spirits,BAR,bottle,-8.02,5.25,4.4,7.44
+Brasa & Co.,P013,Burger bun,Bread,COZINHA,unit,-7.05,4.76,2.65,7.49
+Brasa & Co.,P014,Kitchen sanitizer,Supplies,COMPARTILHADO,L,-7.97,1.77,4.54,-5.35
+Brasa & Co.,P015,Compostable box,Takeout,COMPARTILHADO,unit,-9.03,1.39,3.32,1.83
+Brasa & Co.,P016,Fresh basil,Herbs,OUTRO,kg,-5.64,6.12,2.43,21.37
+Brasa & Co.,P017,Truffle mushrooms,Seasonal,EXCLUIDOS,kg,-6.73,7.32,5.17,30.94
+Jardim Taproom,P001,Beef ribeye,Red meat,COZINHA,kg,-9.43,4.73,4.03,15.82
+Jardim Taproom,P002,Chicken breast,Chicken,COZINHA,kg,-2.42,4.76,4.16,29.45
+Jardim Taproom,P003,Shrimp 21/25,Shrimp,COZINHA,kg,-11.66,9.25,1.68,11.78
+Jardim Taproom,P004,Romaine lettuce,Leafy greens,COZINHA,kg,-1.29,2.29,5.07,23.57
+Jardim Taproom,P005,Tomato,Vegetables,COZINHA,kg,-9.82,3.39,4.96,12.99
+Jardim Taproom,P006,Mozzarella,Cheese,COZINHA,kg,-3.45,8.29,2.32,7.44
+Jardim Taproom,P007,Arborio rice,Rice & grains,COZINHA,kg,-4.98,2.74,1.24,21.07
+Jardim Taproom,P008,Olive oil,Sauces,COZINHA,L,-2.95,9.51,4.37,29.14
+Jardim Taproom,P009,Pilsner keg,Beer,BAR,L,-6.47,3.21,3.94,26.91
+Jardim Taproom,P010,Cola syrup,Soft drinks,BAR,L,-9.25,6.64,0.62,20.28
+Jardim Taproom,P011,House red wine,Wine,GERENTE,bottle,-6.09,2.88,2.85,24.92
+Jardim Taproom,P012,London dry gin,Spirits,BAR,bottle,-11.01,6.53,0.26,18.73
+Jardim Taproom,P013,Burger bun,Bread,COZINHA,unit,-1.17,3.19,4.37,20.37
+Jardim Taproom,P014,Kitchen sanitizer,Supplies,COMPARTILHADO,L,-9.53,9.25,7.44,5.59
+Jardim Taproom,P015,Compostable box,Takeout,COMPARTILHADO,unit,-7.1,1.25,6.8,22.5
+Jardim Taproom,P016,Fresh basil,Herbs,OUTRO,kg,-0.89,0.59,2.87,25.28
+Jardim Taproom,P017,Truffle mushrooms,Seasonal,EXCLUIDOS,kg,-5.04,5.82,1.25,23.71

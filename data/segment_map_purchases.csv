@@ -1,0 +1,21 @@
+group,subgroup,item_code,item_desc,segment,unit,restaurant_scope,special_segment
+Proteins,Red meat,P001,Beef ribeye,COZINHA,kg,ALL,
+Proteins,Chicken,P002,Chicken breast,COZINHA,kg,ALL,
+Seafood,Shrimp,P003,Shrimp 21/25,COZINHA,kg,ALL,
+Produce,Leafy greens,P004,Romaine lettuce,COZINHA,kg,ALL,
+Produce,Vegetables,P005,Tomato,COZINHA,kg,ALL,
+Dairy,Cheese,P006,Mozzarella,COZINHA,kg,ALL,
+Pantry,Rice & grains,P007,Arborio rice,COZINHA,kg,ALL,
+Pantry,Sauces,P008,Olive oil,COZINHA,L,ALL,
+Beverages,Beer,P009,Pilsner keg,BAR,L,ALL,
+Beverages,Soft drinks,P010,Cola syrup,BAR,L,ALL,
+Beverages,Wine,P011,House red wine,GERENTE,bottle,ALL,
+Beverages,Spirits,P012,London dry gin,BAR,bottle,ALL,
+Bakery,Bread,P013,Burger bun,COZINHA,unit,ALL,
+Cleaning,Supplies,P014,Kitchen sanitizer,COMPARTILHADO,L,ALL,
+Packaging,Takeout,P015,Compostable box,COMPARTILHADO,unit,ALL,
+Produce,Herbs,P016,Fresh basil,OUTRO,kg,ALL,
+Produce,Seasonal,P017,Truffle mushrooms,EXCLUIDOS,kg,ALL,
+,Wine,P011,House red wine,COZINHA,,Aurora Bistro,menu prep
+,Herbs,P016,Fresh basil,COZINHA,,Laguna Grill,signature dishes
+,Supplies,P014,Kitchen sanitizer,GERENTE,,Brasa & Co.,ops owner

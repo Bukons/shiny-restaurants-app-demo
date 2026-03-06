@@ -1,0 +1,11 @@
+group,subgroup,item_code,item_desc,segment,unit,restaurant_scope,special_segment
+Main dishes,Steaks,S001,Ribeye plate,COZINHA,unit,ALL,
+Main dishes,Chicken,S002,Herb chicken plate,COZINHA,unit,ALL,
+Main dishes,Seafood,S003,Shrimp risotto,COZINHA,unit,ALL,
+Starters,Salads,S004,Caesar salad,COZINHA,unit,ALL,
+Starters,Bar snacks,S005,Loaded fries,COZINHA,unit,ALL,
+Desserts,Desserts,S006,Cheesecake slice,COZINHA,unit,ALL,
+Drinks,Beer,S007,Draft beer pint,BAR,unit,ALL,
+Drinks,Soft drinks,S008,Soda glass,BAR,unit,ALL,
+Drinks,Wine,S009,House wine glass,GERENTE,unit,ALL,
+Drinks,Cocktails,S010,Signature gin tonic,BAR,unit,ALL,
